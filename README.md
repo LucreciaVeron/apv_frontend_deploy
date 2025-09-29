@@ -27,7 +27,7 @@ El proyecto está dividido en dos repositorios:
 - Agregar página web y teléfono (opcionales).  
 - Actualizar contraseña desde el perfil.  
 
-### 🐶 Administración de pacientes
+### 🐈 Administración de pacientes
 - Formulario para registrar pacientes con:
   - Nombre
   - Propietario
