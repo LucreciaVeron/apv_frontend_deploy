@@ -63,5 +63,9 @@ El proyecto está dividido en dos repositorios:
 ## 🌐 Deploy
 - **Frontend:** Netlify  
 - **Backend:** Render  
-- **Base de datos:** MongoDB Atlas  
+- **Base de datos:** MongoDB Atlas
+
+---
+
+Este proyecto fue creado como parte del curso de Udemy: [JavaScript Moderno: Guía Definitiva Construye +10 Proyectos](https://www.udemy.com/course/javascript-moderno-guia-definitiva-construye-10-proyectos)
 
